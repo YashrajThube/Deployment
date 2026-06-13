@@ -24,9 +24,7 @@ This project combines Audio Signal Processing, Machine Learning, and Web Develop
 
 ---
 
-## 🏗️ System Architecture
 
-![System Architecture](architecture/system-architecture.png)
 
 ---
 
@@ -178,31 +176,6 @@ Metadata Includes:
 * Audio Features
 
 ---
-
-## 📸 Screenshots
-
-### Home Page
-
-![Home Page](screenshots/home-page.png)
-
-### Upload Audio
-
-![Upload Audio](screenshots/upload-audio.png)
-
-### Search Song
-
-![Search Song](screenshots/search-song.png)
-
-### Genre Recommendation
-
-![Genre Recommendation](screenshots/genre-playlist.png)
-
-### Generated Playlist
-
-![Generated Playlist](screenshots/generated-playlist.png)
-
----
-
 ## 🔌 API Endpoints
 
 | Endpoint            | Method | Description                           |
